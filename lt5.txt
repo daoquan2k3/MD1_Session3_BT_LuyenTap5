@@ -1,0 +1,6 @@
+1 Môn học có nhiều Bài tập
+1 Học sinh có nhiều đăng kí
+1 lớp có nhiều học sinh dky
+1 Môn học có nhiều Lớp học
+1 Giảng viên có thể dạy nhiều lớp học
+1 Giảng viên có thể giao nhiều bài tập
